@@ -1,0 +1,120 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630" role="img" aria-label="Hariharan V — Frontend Developer, React and TypeScript">
+  <defs>
+    <linearGradient id="bar-grad" x1="0" y1="0" x2="1200" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#6366f1"/>
+      <stop offset="0.5" stop-color="#22d3ee"/>
+      <stop offset="1" stop-color="#a78bfa"/>
+    </linearGradient>
+    <linearGradient id="hv-grad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#6366f1"/>
+      <stop offset="0.55" stop-color="#22d3ee"/>
+      <stop offset="1" stop-color="#a78bfa"/>
+    </linearGradient>
+    <radialGradient id="glow-indigo" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#6366f1" stop-opacity="0.42"/>
+      <stop offset="1" stop-color="#6366f1" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glow-cyan" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#22d3ee" stop-opacity="0.28"/>
+      <stop offset="1" stop-color="#22d3ee" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glow-violet" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#a78bfa" stop-opacity="0.26"/>
+      <stop offset="1" stop-color="#a78bfa" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="48" height="48" patternUnits="userSpaceOnUse">
+      <path d="M48 0H0v48" fill="none" stroke="#1a2440" stroke-width="1"/>
+    </pattern>
+    <radialGradient id="grid-fade" cx="0.5" cy="0.35" r="0.85">
+      <stop offset="0" stop-color="#ffffff" stop-opacity="0.55"/>
+      <stop offset="1" stop-color="#ffffff" stop-opacity="0"/>
+    </radialGradient>
+    <mask id="grid-mask">
+      <rect width="1200" height="630" fill="url(#grid-fade)"/>
+    </mask>
+    <linearGradient id="card-sheen" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ffffff" stop-opacity="0.045"/>
+      <stop offset="1" stop-color="#ffffff" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Base -->
+  <rect width="1200" height="630" fill="#080b14"/>
+  <ellipse cx="150" cy="30" rx="460" ry="320" fill="url(#glow-indigo)"/>
+  <ellipse cx="1120" cy="110" rx="340" ry="260" fill="url(#glow-cyan)"/>
+  <ellipse cx="980" cy="640" rx="440" ry="300" fill="url(#glow-violet)"/>
+  <rect width="1200" height="630" fill="url(#grid)" mask="url(#grid-mask)"/>
+  <rect width="1200" height="4" fill="url(#bar-grad)"/>
+
+  <!-- Top bar -->
+  <g>
+    <rect x="72" y="50" width="40" height="40" rx="9" fill="#0f1420" stroke="#243047" stroke-width="1"/>
+    <path d="M80.5 60v20M88 60v20M80.5 70h7.5" fill="none" stroke="url(#hv-grad)" stroke-width="2.6" stroke-linecap="round"/>
+    <path d="M92.5 60l4 20 4-20" fill="none" stroke="url(#hv-grad)" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="126" y="77" font-family="'Space Grotesk Variable','Space Grotesk',Verdana,sans-serif" font-size="22" font-weight="600" fill="#e2e8f0">Hariharan V</text>
+    <text x="1128" y="76" text-anchor="end" font-family="'JetBrains Mono Variable','JetBrains Mono',Consolas,monospace" font-size="12.5" letter-spacing="2.2" fill="#64748b">PORTFOLIO · 2026</text>
+  </g>
+
+  <!-- Eyebrow -->
+  <text x="72" y="190" font-family="'JetBrains Mono Variable','JetBrains Mono',Consolas,monospace" font-size="17" letter-spacing="4" fill="#22d3ee">FRONTEND DEVELOPER — REACT &amp; TYPESCRIPT</text>
+
+  <!-- Name -->
+  <text x="72" y="276" font-family="'Space Grotesk Variable','Space Grotesk',Verdana,sans-serif" font-size="84" font-weight="600" letter-spacing="-1.5" fill="#f1f5f9">Hariharan V<tspan fill="url(#hv-grad)">.</tspan></text>
+  <rect x="73" y="298" width="96" height="5" rx="2.5" fill="url(#hv-grad)"/>
+
+  <!-- Tagline -->
+  <text x="72" y="344" font-family="'Inter Variable','Inter',Arial,sans-serif" font-size="22" fill="#94a3b8">Building scalable, intelligent and seamless digital</text>
+  <text x="72" y="376" font-family="'Inter Variable','Inter',Arial,sans-serif" font-size="22" fill="#94a3b8">experiences with React.js, TypeScript and Redux Toolkit.</text>
+
+  <!-- Tag pills -->
+  <g font-family="'JetBrains Mono Variable','JetBrains Mono',Consolas,monospace" font-size="15" letter-spacing="1.5" fill="#cbd5e1">
+    <rect x="72" y="428" width="120" height="38" rx="19" fill="#0f1420" fill-opacity="0.72" stroke="#243047"/>
+    <text x="90" y="452">REACT.JS</text>
+    <rect x="206" y="428" width="141" height="38" rx="19" fill="#0f1420" fill-opacity="0.72" stroke="#243047"/>
+    <text x="224" y="452">TYPESCRIPT</text>
+    <rect x="361" y="428" width="172" height="38" rx="19" fill="#0f1420" fill-opacity="0.72" stroke="#243047"/>
+    <text x="379" y="452">REDUX TOOLKIT</text>
+    <rect x="547" y="428" width="225" height="38" rx="19" fill="#0f1420" fill-opacity="0.72" stroke="#243047"/>
+    <text x="565" y="452">AI + CYBERSECURITY</text>
+  </g>
+
+  <!-- Bottom contact line -->
+  <g font-family="'JetBrains Mono Variable','JetBrains Mono',Consolas,monospace" font-size="14.5" fill="#64748b">
+    <text x="72" y="566">harihari3268@gmail.com</text>
+    <text x="302" y="566" fill="#334155">·</text>
+    <text x="330" y="566">linkedin.com/in/hariharan-v-79677a1b1</text>
+    <text x="706" y="566" fill="#334155">·</text>
+    <text x="734" y="566">Cuddalore, Tamil Nadu, India</text>
+  </g>
+
+  <!-- Code card -->
+  <ellipse cx="977" cy="500" rx="280" ry="150" fill="url(#glow-cyan)"/>
+  <rect x="826" y="168" width="302" height="340" rx="16" fill="#0b1120" stroke="#243047" stroke-width="1.5"/>
+  <rect x="826" y="168" width="302" height="340" rx="16" fill="url(#card-sheen)"/>
+  <line x1="826" y1="211" x2="1128" y2="211" stroke="#1c2740"/>
+  <circle cx="852" cy="189" r="5" fill="#ff5f57" fill-opacity="0.8"/>
+  <circle cx="869" cy="189" r="5" fill="#febc2e" fill-opacity="0.8"/>
+  <circle cx="886" cy="189" r="5" fill="#28c840" fill-opacity="0.8"/>
+  <text x="977" y="194" text-anchor="middle" font-family="'JetBrains Mono Variable','JetBrains Mono',Consolas,monospace" font-size="12.5" fill="#8b9bb8">portfolio.ts</text>
+  <rect x="1078" y="179" width="32" height="20" rx="4" fill="#0f1420" stroke="#2a3b5f"/>
+  <text x="1094" y="193" text-anchor="middle" font-family="'JetBrains Mono Variable','JetBrains Mono',Consolas,monospace" font-size="10.5" fill="#67e8f9">TS</text>
+
+  <!-- Code -->
+  <g font-family="'JetBrains Mono Variable','JetBrains Mono',Consolas,monospace" font-size="14">
+    <text x="846" y="248" fill="#5b6b8c">// portfolio.ts</text>
+    <text x="846" y="273.5"><tspan fill="#c4b5fd">const </tspan><tspan fill="#e2e8f0">dev</tspan><tspan fill="#8b9bb8"> = {</tspan></text>
+    <text x="846" y="299"><tspan fill="#67e8f9">  name</tspan><tspan fill="#8b9bb8">: </tspan><tspan fill="#6ee7b7">"Hariharan V"</tspan><tspan fill="#8b9bb8">,</tspan></text>
+    <text x="846" y="324.5"><tspan fill="#67e8f9">  role</tspan><tspan fill="#8b9bb8">: </tspan><tspan fill="#6ee7b7">"Frontend Developer"</tspan><tspan fill="#8b9bb8">,</tspan></text>
+    <text x="846" y="350"><tspan fill="#67e8f9">  experience</tspan><tspan fill="#8b9bb8">: </tspan><tspan fill="#fcd34d">3</tspan><tspan fill="#8b9bb8">,</tspan></text>
+    <text x="846" y="375.5"><tspan fill="#67e8f9">  stack</tspan><tspan fill="#8b9bb8">: [</tspan><tspan fill="#6ee7b7">"React"</tspan><tspan fill="#8b9bb8">, </tspan><tspan fill="#6ee7b7">"Redux"</tspan><tspan fill="#8b9bb8">],</tspan></text>
+    <text x="846" y="401"><tspan fill="#67e8f9">  focus</tspan><tspan fill="#8b9bb8">: </tspan><tspan fill="#6ee7b7">"Enterprise UIs"</tspan><tspan fill="#8b9bb8">,</tspan></text>
+    <text x="846" y="426.5"><tspan fill="#8b9bb8">} </tspan><tspan fill="#c4b5fd">satisfies</tspan><tspan fill="#e2e8f0"> Developer</tspan><tspan fill="#8b9bb8">;</tspan></text>
+  </g>
+
+  <!-- Status strip -->
+  <g font-family="'JetBrains Mono Variable','JetBrains Mono',Consolas,monospace" font-size="11" fill="#5b6b8c">
+    <text x="846" y="482">TypeScript · strict</text>
+    <circle cx="1052" cy="478" r="3.5" fill="#34d399"/>
+    <text x="1062" y="482" fill="#34d399">no errors</text>
+  </g>
+</svg>

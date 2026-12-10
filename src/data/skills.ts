@@ -1,0 +1,93 @@
+import type { SkillGroup } from '../types';
+
+export const skillGroups: SkillGroup[] = [
+  {
+    id: 'frontend',
+    title: 'Frontend Development',
+    filterLabel: 'Frontend',
+    description: 'Component-driven interfaces, typed with strict tooling and built for scale.',
+    items: ['React.js', 'Next.js', 'TypeScript', 'JavaScript', 'HTML5', 'CSS3', 'Material UI'],
+  },
+  {
+    id: 'state',
+    title: 'State Management',
+    filterLabel: 'State & Data',
+    description: 'Predictable application state and cached server data for complex workflows.',
+    items: ['Redux', 'Redux Toolkit', 'RTK Query'],
+  },
+  {
+    id: 'api',
+    title: 'API Integration',
+    filterLabel: 'APIs',
+    description: 'Reliable data exchange between interfaces, services and payment providers.',
+    items: ['REST APIs', 'Axios', 'Stripe Payment Gateway', 'Backend for Frontend'],
+  },
+  {
+    id: 'forms',
+    title: 'Forms and Validation',
+    filterLabel: 'Forms',
+    description: 'Dynamic enterprise forms with schema-validated, accessible inputs.',
+    items: ['Formik', 'Yup'],
+  },
+  {
+    id: 'tools',
+    title: 'Development Tools',
+    filterLabel: 'Tools',
+    description: 'Version control and tooling that keep delivery predictable.',
+    items: ['Git', 'GitHub', 'GitLab', 'Vite'],
+  },
+  {
+    id: 'ai',
+    title: 'AI and Cybersecurity Project Exposure',
+    filterLabel: 'AI & Security',
+    description:
+      'Technologies explored through a collaborative project — not claimed as expert-level proficiency.',
+    items: [
+      'Python',
+      'FastAPI',
+      'MongoDB',
+      'Large Language Models',
+      'OSV Vulnerability Intelligence',
+      'Security Scanning',
+      'Python AST',
+      'Regular Expressions',
+    ],
+    note: 'Technologies used in a collaborative project',
+  },
+  {
+    id: 'professional',
+    title: 'Professional Skills',
+    filterLabel: 'Professional',
+    description: 'How I work with teams, products and engineering constraints day to day.',
+    items: [
+      'Responsive Web Design',
+      'Testing and Debugging',
+      'Agile Methodology',
+      'Problem-Solving',
+      'Performance Optimization',
+      'Component Architecture',
+      'Role-Based Access Control',
+      'Cross-Functional Collaboration',
+    ],
+  },
+];
+
+export const marqueeTech = [
+  'React',
+  'Next.js',
+  'TypeScript',
+  'JavaScript',
+  'Redux Toolkit',
+  'RTK Query',
+  'Material UI',
+  'Vite',
+  'REST APIs',
+  'Axios',
+  'Formik',
+  'Yup',
+  'Git',
+  'Stripe',
+  'FastAPI',
+  'MongoDB',
+  'Python',
+];

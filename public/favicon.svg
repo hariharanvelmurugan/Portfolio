@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" role="img" aria-label="Hariharan V — HV monogram">
+  <defs>
+    <linearGradient id="hv-bg" x1="0" y1="0" x2="64" y2="64" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#101a30"/>
+      <stop offset="1" stop-color="#080b14"/>
+    </linearGradient>
+    <linearGradient id="hv-stroke" x1="12" y1="14" x2="52" y2="50" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#6366f1"/>
+      <stop offset="0.55" stop-color="#22d3ee"/>
+      <stop offset="1" stop-color="#a78bfa"/>
+    </linearGradient>
+  </defs>
+  <rect width="64" height="64" rx="14" fill="url(#hv-bg)"/>
+  <rect x="0.75" y="0.75" width="62.5" height="62.5" rx="13.25" fill="none" stroke="#243047" stroke-width="1.5"/>
+  <path d="M16 21v22M28 21v22M16 32h12" fill="none" stroke="url(#hv-stroke)" stroke-width="4.5" stroke-linecap="round"/>
+  <path d="M35 21l6.5 22L48 21" fill="none" stroke="url(#hv-stroke)" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

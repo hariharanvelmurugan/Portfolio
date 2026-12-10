@@ -1,0 +1,6 @@
+# Hariharan V — Portfolio
+# Replace the placeholder domain below with the production domain before deploying.
+User-agent: *
+Allow: /
+
+Sitemap: https://your-domain.com/sitemap.xml
